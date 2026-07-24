@@ -1,12 +1,14 @@
 <div align="center">
   <!-- GIF Banner Động -->
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExODZhZ3NuMDlwbjM0eG5kYWF3ODd6OWg4dWN2dnFkbjBxMDJsMzFnbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="100%" height="220px" style="object-fit: cover; border-radius: 10px;" alt="Coding Banner GIF"/>
-
-  <br/><br/>
 
   <!-- Typing SVG Animation -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%90%8B%2C+I'm+Than+Tien+Dung;Aspiring+Business+Analyst+%F0%9F%93%8A;Frontend+%26+Vibe-Coding+Enthusiast+%F0%9F%92%BB;Building+FleetFlow+%F0%9F%9A%9B" alt="Typing SVG" />
 </div>
+
+
+  <br/><br/>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExODZhZ3NuMDlwbjM0eG5kYWF3ODd6OWg4dWN2dnFkbjBxMDJsMzFnbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="auto" height="220px" style="object-fit: cover; border-radius: 10px;" alt="Coding Banner GIF"/>
+
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
